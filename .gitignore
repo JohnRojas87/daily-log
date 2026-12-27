@@ -1,0 +1,16 @@
+# Ignore everything, then allow only app files.
+# This keeps backups, exports and screenshots with health data out of GitHub.
+*
+!.gitignore
+!package.json
+!index.html
+!styles.css
+!app.js
+!rules.js
+!rules.test.js
+!store.js
+!sw.js
+!manifest.webmanifest
+!icon.svg
+!icon-180.png
+!icon-512.png
